@@ -18,11 +18,11 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
-    "@better-auth/drizzle-adapter": "^1.7.31",
+    "@better-auth/drizzle-adapter": "^1.7.32",
     "@ducanh2912/next-pwa": "^10.2.9",
     "@zxing/browser": "^0.2.1",
     "@zxing/library": "^0.23.0",
-    "better-auth": "^1.7.31",
+    "better-auth": "^1.7.32",
     "better-sqlite3": "^12.10.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -55,6 +55,9 @@
   },
   "overrides": {
     "serialize-javascript": "^7.1.1",
-    "esbuild": "^0.25.12"
+    "esbuild": "^0.25.12",
+    "@ducanh2912/next-pwa": {
+      "semver": "^7.8.6"
+    }
   }
 }
