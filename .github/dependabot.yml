@@ -37,6 +37,12 @@ updates:
       - dependency-name: "typescript"
         versions:
           - ">= 7.0.0"
+      # The types must describe the runtime the app ships on (Node 24, see
+      # .nvmrc and the Dockerfile): newer typings let tsc accept APIs that do
+      # not exist there. Raise this bound together with the Node major.
+      - dependency-name: "@types/node"
+        versions:
+          - ">= 25.0.0"
 
   # GitHub Actions workflows (root)
   - package-ecosystem: "github-actions"
